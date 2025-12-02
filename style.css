@@ -76,7 +76,7 @@ text-transform: uppercase;
 .filter{
   display: flex;
   justify-content: space-around;
-   width: 100%;
+   width: 90%;
   margin: 1em auto;
 }
 
@@ -202,6 +202,11 @@ label{
   color: black;
 }
 
+label::after{
+  content: "*";
+  color: red;
+}
+
 #nameInput , #typeselect , #numberInput, #intensityselect, #levelselect{
   height: 45px;
   width: 100%;
@@ -288,3 +293,174 @@ label{
   border: 2px solid white;
 }
 
+
+@media (max-width: 1300px){
+  #AddworkoutBtn{
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 1150px){
+  .mainNav, .filter{
+    justify-content: space-between;
+    padding: 20px;
+  }
+
+  .filter{
+    width: 100%;
+    margin: 0;
+  }
+
+  .filter h2{
+    font-size: 1.4rem;
+    text-align: left;
+  }
+
+  .strategyfilter .active, .strafilter{
+    width: 150px;
+    font-size: 1rem;
+  }
+
+  .addworkout{
+    width: 95%;
+  }
+}
+
+@media (max-width: 810px){
+  .logoIcon{
+    font-size: 1.6rem;
+  }
+
+  .logoside h1{
+    font-size: 1.6rem;
+  }
+
+  .undoredoBtn .active , .unreBtn{
+    width: 100px;
+    font-size: 0.9rem;
+  }
+
+  .filter h2{
+    font-size: 1.2rem;
+    text-align: left;
+  }
+
+  .strategyfilter .active, .strafilter{
+    width: 140px;
+    font-size: 0.9rem;
+  }
+
+  #showWorkoutBtn{
+    font-size: 1rem;
+  }
+
+   #AddworkoutBtn{
+    font-size: 0.8rem;
+    width: 170px;
+  }
+}
+
+@media (max-width:687px){
+    .logoIcon{
+    font-size: 1.5rem;
+  }
+
+  .logoside h1{
+    font-size: 1.5rem;
+  }
+
+  .undoredoBtn .active , .unreBtn{
+    width: 95px;
+    font-size: 0.8rem;
+  }
+
+  .filter h2{
+    font-size: 1.1rem;
+    text-align: left;
+  }
+
+  .strategyfilter .active, .strafilter{
+    width: 130px;
+    font-size: 0.8rem;
+  }
+
+  #showWorkoutBtn{
+    font-size: 0.8rem;
+  }
+
+   #AddworkoutBtn{
+    font-size: 0.9rem;
+    width: 170px;
+  }
+
+  .addworkout{
+    flex-direction: column;
+  }
+}
+
+@media (max-width:620px){
+    .logoIcon{
+    font-size: 1.3rem;
+  }
+
+  .logoside h1{
+    font-size: 1.3rem;
+  }
+
+  .undoredoBtn .active , .unreBtn{
+    width: 90px;
+    font-size: 0.6rem;
+  }
+
+  .strategyfilter .active, .strafilter{
+    width: 170px;
+    font-size: 1rem;
+  }
+
+  #showWorkoutBtn{
+    font-size: 1rem;
+    width: 95%;
+  }
+
+   #AddworkoutBtn{
+    font-size: 0.8rem;
+    width: 170px;
+  }
+
+  .addworkout{
+    flex-direction: column;
+    margin: 0em auto;
+  }
+  .filter{
+    flex-direction: column;
+  }
+  
+  .filter h2{
+    display: none;
+  }
+}
+
+@media (max-width: 498px){
+   .logoIcon{
+    font-size: 1rem;
+  }
+
+  .logoside h1{
+    font-size: 1rem;
+  }
+
+  .undoredoBtn .active , .unreBtn{
+    width: 90px;
+    font-size: 0.5rem;
+  }
+
+  .strategyfilter .active, .strafilter{
+    width: 190px;
+    font-size: 0.9rem;
+  }
+
+  #showWorkoutBtn{
+    font-size: 0.9rem;
+    width: 95%;
+  }
+}
