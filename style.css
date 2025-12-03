@@ -264,6 +264,178 @@ label::after{
   padding: 10px;
 }
 
+.workoutlist{
+  height: 110px;
+  width: 67%;
+  margin: 1em auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-radius: 12px;
+  align-items: center;
+  border: 2px solid black;
+  background-color: white;
+}
+
+ .midbox{
+  display: flex;
+  gap: 0px;
+}
+
+.workoutlist h1{
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+}
+
+.durationpara {
+  font-size: 0.9rem;
+  background-color: rgb(16, 99, 252);
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 7px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.badges-high{
+  font-size: 0.9rem;
+  background-color: #E53935;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 7px 2px;
+  border-radius: 8px;
+}
+
+.badges-medium{
+   font-size: 0.9rem;
+  background-color: #FB8C00;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 7px 2px;
+  border-radius: 8px;
+}
+
+.badges-low{
+   font-size: 0.9rem;
+  background-color: #43A047;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 7px 2px;
+  border-radius: 8px;
+}
+
+.badge-beginner{
+  font-size: 0.9rem;
+  background-color: #64B5F6;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 7px ;
+  border-radius: 8px;
+}
+
+.badge-intermediate{
+  font-size: 0.9rem;
+  background-color: #1976D2;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 7px ;
+  border-radius: 8px;
+}
+
+.badge-advanced{
+  font-size: 0.9rem;
+  background-color:#0D47A1;
+  text-transform: capitalize;
+  padding: 6px;
+  height: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 7px;
+  border-radius: 8px;
+}
+
+.badge-cardio{
+  font-size: 1rem;
+  background-color:#F06292;
+  text-transform: capitalize;
+  padding: 8px;
+  height: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+.badge-flexibility{
+  font-size: 1rem;
+  background-color:#26A69A;
+  text-transform: capitalize;
+  padding: 8px;
+  height: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+.badge-strength{
+  font-size: 1rem;
+  background-color:#5E35B1;
+  text-transform: capitalize;
+  padding: 8px;
+  height: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+.badge-weight{
+  font-size: 1rem;
+  background-color:#F4511E;
+  text-transform: capitalize;
+  padding: 8px;
+  height: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+.delete-Btn{
+  color: #E53935;
+  border: none;
+  font-size: 2rem;
+  background-color: white;
+  margin: 5px;
+}
+.edit-Btn{
+  color: #1976D2;
+  margin: 5px;
+   border: none;
+  font-size: 2rem;
+  background-color: white;
+}
+
+
 .dark{
   background-color: black;
   color: white;
@@ -335,7 +507,155 @@ label::after{
 .dark p , .dark h1, .dark h3{
    color: white;
   background-color: black;
-  /* border: 2px solid white; */
+}
+.dark .workoutlist{
+  background-color: black;
+  border: 2px solid white;
+}
+
+.dark .durationpara {
+  font-size: 0.9rem;
+  background-color: rgb(16, 99, 252);
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 7px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.dark .badges-high{
+  font-size: 0.9rem;
+  background-color: #E53935;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 7px 2px;
+  border-radius: 8px;
+}
+
+.dark .badges-medium{
+   font-size: 0.9rem;
+  background-color: #FB8C00;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 7px 2px;
+  border-radius: 8px;
+}
+
+.dark .badges-low{
+   font-size: 0.9rem;
+  background-color: #43A047;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 7px 2px;
+  border-radius: 8px;
+}
+
+.dark .badge-beginner{
+  font-size: 0.9rem;
+  background-color: #64B5F6;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 7px ;
+  border-radius: 8px;
+}
+
+.dark .badge-intermediate{
+  font-size: 0.9rem;
+  background-color: #1976D2;
+  text-transform: capitalize;
+  height: 30px;
+  padding: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 7px ;
+  border-radius: 8px;
+}
+
+.dark .badge-advanced{
+  font-size: 0.9rem;
+  background-color:#0D47A1;
+  text-transform: capitalize;
+  padding: 6px;
+  height: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 7px;
+  border-radius: 8px;
+}
+
+.dark .badge-cardio{
+  font-size: 1rem;
+  background-color:#F06292;
+  text-transform: capitalize;
+  padding: 8px;
+  height: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+.dark .badge-flexibility{
+  font-size: 1rem;
+  background-color:#26A69A;
+  text-transform: capitalize;
+  padding: 8px;
+  height: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+.dark .badge-strength{
+  font-size: 1rem;
+  background-color:#5E35B1;
+  text-transform: capitalize;
+  padding: 8px;
+  height: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+.dark .badge-weight{
+  font-size: 1rem;
+  background-color:#F4511E;
+  text-transform: capitalize;
+  padding: 8px;
+  height: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+.delete-Btn{
+  color: #E53935;
+  border: none;
+  font-size: 2rem;
+  margin: 5px;
+}
+.edit-Btn{
+  color: #1976D2;
+  margin: 5px;
+   border: none;
+  font-size: 2rem;
 }
 
 
@@ -367,6 +687,10 @@ label::after{
   }
 
   .addworkout{
+    width: 95%;
+  }
+
+   .strategyBox , .workoutlist{
     width: 95%;
   }
 }
@@ -403,6 +727,17 @@ label::after{
     font-size: 0.8rem;
     width: 170px;
   }
+
+   .strategyBox h3{
+    font-size: 1.4rem;
+    padding: 20px 0 0 0 ;
+  }
+
+   .strategyBox h1{
+    font-size: 3rem;
+  }
+
+ 
 }
 
 @media (max-width:687px){
@@ -441,6 +776,7 @@ label::after{
   .addworkout{
     flex-direction: column;
   }
+
 }
 
 @media (max-width:620px){
@@ -495,17 +831,74 @@ label::after{
   }
 
   .undoredoBtn .active , .unreBtn{
-    width: 90px;
-    font-size: 0.5rem;
+    width: 80px;
+    font-size: 0.7rem;
+  }
+
+  .strategyfilter{
+    margin: 0.5em;
   }
 
   .strategyfilter .active, .strafilter{
-    width: 190px;
+    width: 180px;
     font-size: 0.9rem;
   }
 
   #showWorkoutBtn{
     font-size: 0.9rem;
     width: 95%;
+    margin: 0.5em;
+  }
+
+  .workoutlist{
+    height: 90px;
+    margin: 0.5em auto;
+  }
+
+  .workoutlist h1{
+    font-size: 1.5rem;
+  }
+
+  .delete-Btn , .edit-Btn{
+    font-size: 1.5rem;
+  }
+
+  .durationpara , .badges-high,.badges-low,.badges-medium , .badge-advanced,.badge-beginner,.badge-intermediate,.badge-cardio,.badge-flexibility,.badge-strength,.badge-weight{
+    font-size: 0.7rem;;
+  text-transform: capitalize;
+  padding: 5px;
+  height: 23px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  text-align: center;
+  margin: 5px;
+  border-radius: 8px;
+  }
+
+  .strategyBox{
+    height: 150px;
+    padding: 0;
+  }
+
+  .strategyBox h3{
+    font-size: 1.2rem;
+  }
+
+  .strategyBox h1{
+    font-size: 2.5rem;
+  }
+
+  .strategyBox p{
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 560px){
+    .logoIcon{
+    font-size: 0.9rem;
+  }
+
+  .logoside h1{
+    font-size: 0.9rem;
   }
 }

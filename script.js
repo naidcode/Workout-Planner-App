@@ -106,19 +106,6 @@ class Workoutmanager {
   getStrategy() {
     return this.#strategies;
   }
-
-  StrateryFiltering(filter) {
-    if (filter === "calories") {
-      this.setStrategy( new Strategybaterate())
-    } else if (filter === "score") {
-       this.setStrategy(new StrategyAvgCalculate());
-    } else if (filter === "timing") {
-       this.setStrategy(new Strategyrecommendation());
-    }
-
-    return this.getStrategy();
-  }
-
   getworkout() {
     return [...this.#workout];
   }
@@ -299,18 +286,16 @@ class UIRenderer {
        <div class="workoutlist">
     <div class="workoutbox1">
       <h1>${work.name}</h1>
-      <p>${(String(work.duration))} min</p>
-       <p>${work.intensity}</p>
+      <div class="midbox">
+      <p class="durationpara">${(String(work.duration))} min</p>
+       <p class="badges-${work.intensity}">${work.intensity}</p>
       <p class="badge-${work.level}">${work.level}</p>
+      </div>
     </div>
     <div class="workoutbox2">
       <h3 class="badge-${work.type}">${work.type}</h3>
-      <button class="delete-Btn" data-id="${work.id}">
-        <span class="material-icons deleteIcon">delete</span>
-      </button>
-      <button class="edit-Btn" data-id="${work.id}">
-        <span class="material-icons editIcon">edit</span>
-      </button>
+        <span class="material-icons delete-Btn" data-id="${work.id}">delete</span>
+        <span class="material-icons edit-Btn" data-id="${work.id}">edit</span>
     </div>
   </div>
         `;
