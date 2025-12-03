@@ -645,17 +645,19 @@ label::after{
   border-radius: 8px;
 }
 
-.delete-Btn{
+.dark .delete-Btn{
   color: #E53935;
   border: none;
   font-size: 2rem;
   margin: 5px;
+  background-color: transparent;
 }
-.edit-Btn{
+.dark .edit-Btn{
   color: #1976D2;
   margin: 5px;
    border: none;
   font-size: 2rem;
+  background-color: transparent;
 }
 
 
