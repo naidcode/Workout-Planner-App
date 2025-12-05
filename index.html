@@ -1,103 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Workout Planeer App</title>
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
-  <link rel="stylesheet" href="style.css">
-  <title>Workout Planeer App</title>
-</head>
-
-<body>
-  <!-- Navbar -->
-  <div class="mainNav">
-    <div class="logoside">
-      <span class="material-icons logoIcon">fitness_center</span>
-      <h1>Workout Planner</h1>
+  <body>
+    <!-- Navbar -->
+    <div class="mainNav">
+      <div class="logoside">
+        <span class="material-icons logoIcon">fitness_center</span>
+        <h1>Workout Planner</h1>
+      </div>
+      <div class="undoredoBtn">
+        <button class="unreBtn active" data-filter="undo">
+          <span class="material-icons UndoIcon">undo</span>
+          Undo
+        </button>
+        <button class="unreBtn" data-filter="redo">
+          <span class="material-icons redoIcon">redo</span>
+          Redo
+        </button>
+        <button id="darkMode">
+          <span class="material-icons darkIcon">dark_mode</span>
+          <span class="material-icons lightIcon">light_mode</span>
+        </button>
+      </div>
     </div>
-    <div class="undoredoBtn">
-      <button class="unreBtn active" data-filter="undo">
-        <span class="material-icons UndoIcon">undo</span>
-        Undo
+    <div class="filter">
+      <div class="strategyfilter">
+        <h2>Calculation Strategy</h2>
+        <div class="mainfilter">
+          <button class="strafilter active" data-filter="calories">
+            <span class="material-icons caloriesIcon"
+              >local_fire_department</span
+            >
+            Calories
+          </button>
+          <button class="strafilter" data-filter="score">
+            <span class="material-icons scoreIcon">emoji_events</span>
+            Score
+          </button>
+          <button class="strafilter" data-filter="timing">
+            <span class="material-icons timingIcon">timer</span>
+            Timing
+          </button>
+        </div>
+      </div>
+      <button id="showWorkoutBtn">
+        <span class="material-icons AddIcon">add</span> Add Workout
       </button>
-      <button class="unreBtn" data-filter="redo">
-        <span class="material-icons redoIcon">redo</span>
-        Redo
-      </button>
-      <button id="darkMode">
-        <span class="material-icons darkIcon">dark_mode</span>
-        <span class="material-icons lightIcon">light_mode</span>
-      </button>
     </div>
-  </div>
-  <div class="filter">
-    <div class="strategyfilter">
-      <h2>Calculation Strategy</h2>
-      <div class="mainfilter">
-        <button class="strafilter active" data-filter="calories">
-          <span class="material-icons caloriesIcon">local_fire_department</span>
-          Calories</button>
-        <button class="strafilter" data-filter="score">
-          <span class="material-icons scoreIcon">emoji_events</span>
-          Score</button>
-        <button class="strafilter" data-filter="timing">
-          <span class="material-icons timingIcon">timer</span>
-          Timing</button>
+    <div class="box">
+      <div class="addworkout">
+        <div class="name">
+          <label for="">Name </label>
+          <input type="text" id="nameInput" placeholder="e.g, Push-Ups" />
+        </div>
+        <div class="type">
+          <label for="">Type </label>
+          <select name="" id="typeselect">
+            <option value="selecttype">Select Type</option>
+            <option value="cardio">Cardio</option>
+            <option value="flexibility">Flexibility</option>
+            <option value="strength">Strength</option>
+            <option value="weight">Weight</option>
+          </select>
+        </div>
+        <div class="number">
+          <label for="">Duration </label>
+          <input type="number" placeholder="30 min" id="numberInput" />
+        </div>
+        <div class="intens">
+          <label for="">Intensity </label>
+          <select name="" id="intensityselect">
+            <option value="selectintensity">Select Intensity</option>
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Low</option>
+          </select>
+        </div>
+        <div class="level">
+          <label for="">Level </label>
+          <select name="" id="levelselect">
+            <option value="selectlevel">Select Level</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </div>
+        <button id="AddworkoutBtn">Add Workout</button>
       </div>
     </div>
-    <button id="showWorkoutBtn"><span class="material-icons AddIcon">add</span>
-      Add Workout</button>
-  </div>
-  <div class="box">
-    <div class="addworkout">
-      <div class="name">
-        <label for="">Name </label>
-        <input type="text" id="nameInput" placeholder="e.g, Push-Ups">
-      </div>
-      <div class="type">
-        <label for="">Type </label>
-        <select name="" id="typeselect">
-          <option value="selecttype">Select Type</option>
-          <option value="cardio">Cardio</option>
-          <option value="flexibility">Flexibility</option>
-          <option value="strength">Strength</option>
-          <option value="weight">Weight</option>
-        </select>
-      </div>
-      <div class="number">
-        <label for="">Duration </label>
-        <input type="number" placeholder="30 min" id="numberInput">
-      </div>
-      <div class="intens">
-        <label for="">Intensity </label>
-        <select name="" id="intensityselect">
-          <option value="selectintensity">Select Intensity</option>
-          <option value="high">High</option>
-          <option value="medium">Medium</option>
-          <option value="low">Low</option>
-        </select>
-      </div>
-      <div class="level">
-        <label for="">Level </label>
-        <select name="" id="levelselect">
-          <option value="selectlevel">Select Level</option>
-          <option value="beginner">Beginner</option>
-          <option value="intermediate">Intermediate</option>
-          <option value="advanced">Advanced</option>
-        </select>
-      </div>
-      <button id="AddworkoutBtn">Add Workout</button>
+    <div class="workoutmainList" id="workoutmainList"></div>
+    <div class="strategyBox" id="strategyBox">
+      <h3 id="strategyvalue">Workout Calculator</h3>
+      <h1 id="strategyh1">0</h1>
+      <p id="strategypara">Add Workout To See the Calsulations</p>
     </div>
-  </div>
-  <div class="workoutmainList" id="workoutmainList"></div>
-  <div class="strategyBox" id="strategyBox">
-    <h3 id="strategyvalue">Workout Calculator</h3>
-    <h1 id="strategyh1">0</h1>
-    <p id="strategypara">Add Workout To See the Calsulations</p>
-  </div>
-</body>
-<script src="script.js"></script>
-
+  </body>
+  <script src="script.js"></script>
 </html>
